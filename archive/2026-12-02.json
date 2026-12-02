@@ -1,0 +1,2801 @@
+{
+  "run_at": "2026-12-02T06:00:18.563366+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "counts": {
+    "candidates": 102,
+    "scored": 82,
+    "selected": 7
+  },
+  "selected": [
+    {
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "canonical_url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T05:03:32+00:00",
+      "score": 8,
+      "category": "security",
+      "why": "WebP redaction flaw leaks cropped data",
+      "action": "learn"
+    },
+    {
+      "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "canonical_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "score": 8,
+      "category": "devops",
+      "why": "New Vercel Firewall CLI primitive for your deployments",
+      "action": "learn"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "canonical_url": "https://hetzner.com/ai/inference-api",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 536,
+      "published_at": "2026-12-01T08:51:47+00:00",
+      "score": 7,
+      "category": "ai",
+      "why": "Cheap GPU inference on Hetzner",
+      "action": "learn"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 163,
+      "published_at": "2026-11-30T04:25:25+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "S3 partial multipart reads enable streaming uploads",
+      "action": "learn"
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "canonical_url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "source": "rss:Kubernetes",
+      "sources": [
+        "rss:Kubernetes"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T18:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "PSI improves your K8s resource debugging",
+      "action": "learn"
+    },
+    {
+      "title": "Vercel Egress Firewall is available in private beta",
+      "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "new Vercel egress control for serverless functions",
+      "action": "aware"
+    },
+    {
+      "title": "Vercel Connect adds a managed AWS connector",
+      "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "Managed AWS connector simplifies your Vercel+AWS backend integration",
+      "action": "learn"
+    }
+  ],
+  "scored": [
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "canonical_url": "https://astral.sh/blog/ty-1.0",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 491,
+      "published_at": "2026-12-01T16:55:20+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "Python tooling, not your TS/Node stack",
+      "action": "skip"
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "canonical_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 262,
+      "published_at": "2026-12-01T19:07:37+00:00",
+      "score": 4,
+      "category": "backend",
+      "why": "ATProto beta; niche protocol, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "canonical_url": "https://adventofcode.com/2026",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 747,
+      "published_at": "2026-11-30T04:16:45.487000-06:00",
+      "score": 1,
+      "category": "testing",
+      "why": "Annual coding event, no technical shift",
+      "action": "skip"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "canonical_url": "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 1314,
+      "published_at": "2026-12-01T23:04:12+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Business news, zero technical impact",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "canonical_url": "https://aboutamazon.com/amazon-ergo",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 1132,
+      "published_at": "2026-12-01T17:52:30+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "New open-weights model; read-only for you",
+      "action": "skip"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "canonical_url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 618,
+      "published_at": "2026-12-01T17:09:12+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Celebrity death, irrelevant to stack",
+      "action": "skip"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "canonical_url": "https://nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 257,
+      "published_at": "2026-12-01T23:09:16+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Business figure death, not tech",
+      "action": "skip"
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "canonical_url": "https://argmin.net/p/cryptopocalypse",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 527,
+      "published_at": "2026-12-01T15:37:49+00:00",
+      "score": 2,
+      "category": "security",
+      "why": "Likely crypto-market hype, not crypto primitives",
+      "action": "skip"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "canonical_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 453,
+      "published_at": "2026-12-01T15:41:50+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "Single vendor account issue, not generalizable",
+      "action": "skip"
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "canonical_url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 248,
+      "published_at": "2026-12-01T21:01:18+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "Gaming copyright law, no stack impact",
+      "action": "skip"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "canonical_url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 352,
+      "published_at": "2026-12-01T16:27:59+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "canonical_url": "https://nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 289,
+      "published_at": "2026-12-01T17:56:29+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "canonical_url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 305,
+      "published_at": "2026-12-01T17:14:13+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "canonical_url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 405,
+      "published_at": "2026-12-01T13:36:15+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "canonical_url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 182,
+      "published_at": "2026-12-01T20:39:45+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "canonical_url": "https://hugo0.com/micromorts",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 324,
+      "published_at": "2026-12-01T14:13:59+00:00",
+      "score": 1,
+      "category": "testing",
+      "why": "Off-topic mortality viz",
+      "action": "skip"
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "canonical_url": "https://adam.ci/train/goals-do-not-work",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 446,
+      "published_at": "2026-12-01T11:00:09+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Productivity opinion, not tech",
+      "action": "skip"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "canonical_url": "https://hetzner.com/ai/inference-api",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 536,
+      "published_at": "2026-12-01T08:51:47+00:00",
+      "score": 7,
+      "category": "ai",
+      "why": "Cheap GPU inference on Hetzner",
+      "action": "learn"
+    },
+    {
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "canonical_url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 98,
+      "published_at": "2026-12-02T00:52:21+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Opinion on vuln FUD, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "canonical_url": "https://lucumr.pocoo.org/2026/11/28/bob",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 488,
+      "published_at": "2026-12-01T08:46:34+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Unknown story, likely noise",
+      "action": "skip"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 208,
+      "published_at": "2026-12-01T17:06:27+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Biology research model, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "canonical_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 175,
+      "published_at": "2026-12-01T17:52:57+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Another open-weight model, no API change",
+      "action": "skip"
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "canonical_url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 95,
+      "published_at": "2026-12-01T21:20:01+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Niche fine-tune, no adoption signal",
+      "action": "skip"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "canonical_url": "https://quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 124,
+      "published_at": "2026-12-01T18:05:55+00:00",
+      "score": 1,
+      "category": "ai",
+      "why": "Theoretical biology, zero code impact",
+      "action": "skip"
+    },
+    {
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "canonical_url": "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 322,
+      "published_at": "2026-12-01T08:18:00+00:00",
+      "score": 3,
+      "category": "backend",
+      "why": "C++ opinion piece, you write TypeScript",
+      "action": "skip"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "canonical_url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 217,
+      "published_at": "2026-12-01T12:13:00+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "canonical_url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 92,
+      "published_at": "2026-12-01T20:30:45+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "canonical_url": "https://sharamp.com/personal/moat",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T22:15:36+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "canonical_url": "https://cirg.org/statements/1",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 801,
+      "published_at": "2026-11-30T22:55:32+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "canonical_url": "https://sltrib.com/annual-report-2026",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 85,
+      "published_at": "2026-12-01T21:14:21+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "canonical_url": "https://lrb.co.uk/blog/2026/december/unnatural-maths",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T21:00:51+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "canonical_url": "https://draftmux.raine.dev/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 199,
+      "published_at": "2026-12-01T11:29:50+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Best Buy putting 4k UHD discs back on store shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "canonical_url": "https://mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 689,
+      "published_at": "2026-11-30T22:58:26+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "canonical_url": "https://github.com/Vinay-Umrethe/heretic",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 38,
+      "published_at": "2026-12-02T02:30:49+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "canonical_url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 101,
+      "published_at": "2026-12-01T09:42:22.233000-06:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Ergo",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "canonical_url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 80,
+      "published_at": "2026-12-01T17:55:56+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+      "url": "https://laravel.com/rust",
+      "canonical_url": "https://laravel.com/rust",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T17:39:16+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Clairic and Clairic-flash are now open-weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "canonical_url": "https://blog.cloudflare.com/open-clairic",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 303,
+      "published_at": "2026-12-01T03:08:58+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Vercel CI now supports public GitHub repositories",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T20:13:00+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Streamlined domain setup and overview page",
+      "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "canonical_url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T19:24:00+00:00",
+      "score": 0,
+      "category": "unscored",
+      "why": "",
+      "action": "skip"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "canonical_url": "https://adventofpuzzles.io/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 374,
+      "published_at": "2026-12-01T00:01:11+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Fun puzzles, not relevant to your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 26,
+      "published_at": "2026-12-02T01:56:11+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Opinion on AI art workflows, low signal",
+      "action": "skip"
+    },
+    {
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "canonical_url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 318,
+      "published_at": "2026-12-01T00:50:51+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Medical trivia, zero dev relevance",
+      "action": "skip"
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "canonical_url": "https://bagginsend.net/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 105,
+      "published_at": "2026-12-01T11:48:09+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Likely personal blog, no technical value",
+      "action": "skip"
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "canonical_url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "source": "rss:Kubernetes",
+      "sources": [
+        "rss:Kubernetes"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T18:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "PSI improves your K8s resource debugging",
+      "action": "learn"
+    },
+    {
+      "title": "Pegasus spyware maker registers as a Canadian lobby",
+      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "canonical_url": "https://thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 155,
+      "published_at": "2026-12-01T06:46:14+00:00",
+      "score": 2,
+      "category": "security",
+      "why": "Political lobbying news, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "AWS Bedrock agent update, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "Partnership announcement, no technical primitive",
+      "action": "skip"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "canonical_url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 311,
+      "published_at": "2026-11-30T23:00:42+00:00",
+      "score": 1,
+      "category": "ai",
+      "why": "Quantum research paper, far from production",
+      "action": "skip"
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "canonical_url": "https://local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 209,
+      "published_at": "2026-12-01T02:45:29+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "FAA incident postmortem, not your infrastructure",
+      "action": "skip"
+    },
+    {
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:11:00+00:00",
+      "score": 3,
+      "category": "devops",
+      "why": "AWS compliance service; not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "canonical_url": "https://blog.cloudflare.com/pq-is-still-safe",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 231,
+      "published_at": "2026-12-01T01:34:31+00:00",
+      "score": 4,
+      "category": "security",
+      "why": "PQC discussion, no immediate code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 3,
+      "category": "devops",
+      "why": "AWS supply-chain preview; not your tooling",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "Another Bedrock model; not your runtime",
+      "action": "skip"
+    },
+    {
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "AWS agent governance; irrelevant to you",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Bedrock AgentCore runtime update; only relevant if you use AWS AI agents",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Cost visibility for Bedrock agents; incremental ops improvement",
+      "action": "skip"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "Claude agents on Bedrock preview; notable if you're on AWS AI stack",
+      "action": "skip"
+    },
+    {
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 1,
+      "category": "ai",
+      "why": "GPT-6 doesn't exist; likely hallucinated/misleading announcement",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Third-party guardrails for Bedrock; niche policy feature",
+      "action": "skip"
+    },
+    {
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "canonical_url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 22,
+      "published_at": "2026-12-02T00:08:29+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "Irrelevant to your stack; home networking tip",
+      "action": "skip"
+    },
+    {
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "score": 5,
+      "category": "security",
+      "why": "AWS Private CA niche; only if you manage certs",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T14:59:00+00:00",
+      "score": 5,
+      "category": "backend",
+      "why": "Athena/DuckDB preview; not your Postgres/Supabase stack",
+      "action": "skip"
+    },
+    {
+      "title": "age and post-quantum cryptography",
+      "url": "https://age-encryption.org/pq-warning",
+      "canonical_url": "https://age-encryption.org/pq-warning",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 49,
+      "published_at": "2026-12-01T08:56:05.712000-06:00",
+      "score": 6,
+      "category": "security",
+      "why": "age tool + PQC discussion; awareness only",
+      "action": "skip"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "canonical_url": "https://bel.belfortlabs.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 256,
+      "published_at": "2026-11-30T22:27:19+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Research demo; homomorphic encryption too slow for prod",
+      "action": "skip"
+    },
+    {
+      "title": "“…and the proof is checked in Lean”",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "canonical_url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 60,
+      "published_at": "2026-12-01T06:26:10.113000-06:00",
+      "score": 3,
+      "category": "backend",
+      "why": "Formal verification, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "canonical_url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 146,
+      "published_at": "2026-12-01T00:27:51+00:00",
+      "score": 1,
+      "category": "frontend",
+      "why": "Historical trivia, irrelevant",
+      "action": "skip"
+    },
+    {
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com/",
+      "canonical_url": "https://tecolot.com/",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 18,
+      "published_at": "2026-12-01T14:14:09.002000-06:00",
+      "score": 4,
+      "category": "devops",
+      "why": "Another macOS terminal, low adoption",
+      "action": "skip"
+    },
+    {
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "canonical_url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T05:03:32+00:00",
+      "score": 8,
+      "category": "security",
+      "why": "WebP redaction flaw leaks cropped data",
+      "action": "learn"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "canonical_url": "https://adventofcode.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 422,
+      "published_at": "2026-11-30T11:52:50+00:00",
+      "score": 2,
+      "category": "testing",
+      "why": "Annual coding puzzle, not a shift",
+      "action": "skip"
+    },
+    {
+      "title": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "canonical_url": "https://italiaciv.it/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 144,
+      "published_at": "2026-11-30T22:18:48+00:00",
+      "score": 3,
+      "category": "backend",
+      "why": "Unclear project, no stack relevance",
+      "action": "skip"
+    },
+    {
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "canonical_url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "AI Gateway BYOK fallback, niche infra",
+      "action": "skip"
+    },
+    {
+      "title": "Opus 5.5 is the most condescending model",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "canonical_url": "https://micjm.com/blog/opus-5.5-most-condescending",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 108,
+      "published_at": "2026-11-30T22:54:47+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Model personality opinion, not actionable",
+      "action": "skip"
+    },
+    {
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "canonical_url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 89,
+      "published_at": "2026-12-01T00:22:15+00:00",
+      "score": 1,
+      "category": "ai",
+      "why": "Speculative clickbait, no technical substance",
+      "action": "skip"
+    },
+    {
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "canonical_url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 16,
+      "published_at": "2026-12-01T10:41:19.605000-06:00",
+      "score": 6,
+      "category": "testing",
+      "why": "Mutation testing discussion, niche practice",
+      "action": "skip"
+    },
+    {
+      "title": "Introducing Laravel Rust",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "canonical_url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 7,
+      "published_at": "2026-12-01T17:33:38.027000-06:00",
+      "score": 2,
+      "category": "backend",
+      "why": "PHP/Rust bridge irrelevant to your TS/Node stack",
+      "action": "skip"
+    },
+    {
+      "title": "NESDev Compo '26",
+      "url": "https://itch.io/jam/nesdev-compo-2026",
+      "canonical_url": "https://itch.io/jam/nesdev-compo-2026",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 5,
+      "published_at": "2026-12-01T20:15:26.547000-06:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Retro console dev, zero relevance to your work",
+      "action": "skip"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "canonical_url": "https://rtfeldman.com/roc-0.1.0",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 179,
+      "published_at": "2026-11-30T06:52:37.778000-06:00",
+      "score": 4,
+      "category": "backend",
+      "why": "New language Roc, but not targeting your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Security Review now supports Deep Scans",
+      "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "canonical_url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "score": 5,
+      "category": "security",
+      "why": "Security scanner update, incremental for your pipelines",
+      "action": "skip"
+    },
+    {
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "AI model release, not a primitive you'd adopt",
+      "action": "skip"
+    },
+    {
+      "title": "Vercel Egress Firewall is available in private beta",
+      "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "new Vercel egress control for serverless functions",
+      "action": "aware"
+    },
+    {
+      "title": "Trace a recursive DNS lookup in your browser",
+      "url": "https://dunin.dundns.eu/",
+      "canonical_url": "https://dunin.dundns.eu/",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-01T05:56:10.571000-06:00",
+      "score": 4,
+      "category": "devops",
+      "why": "browser DNS debugging tool, niche utility",
+      "action": "skip"
+    },
+    {
+      "title": "A design for a mechanical computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "canonical_url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 9,
+      "published_at": "2026-12-01T08:34:46.375000-06:00",
+      "score": 1,
+      "category": "backend",
+      "why": "mechanical computer design, not relevant",
+      "action": "skip"
+    },
+    {
+      "title": "Bring your own backend for Vercel Board",
+      "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "canonical_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T21:03:00+00:00",
+      "score": 6,
+      "category": "devops",
+      "why": "Vercel dashboard adds custom backend support",
+      "action": "skip"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "canonical_url": "https://orlp.net/blog/utf8-dfa",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 79,
+      "published_at": "2026-11-30T10:55:17.521000-06:00",
+      "score": 5,
+      "category": "backend",
+      "why": "optimized UTF-8 parsing algorithm, incremental",
+      "action": "skip"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "canonical_url": "https://scottaaronson.blog/?p=10405",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 50,
+      "published_at": "2026-11-30T14:51:01.314000-06:00",
+      "score": 2,
+      "category": "backend",
+      "why": "Vague title, no actionable tech signal",
+      "action": "skip"
+    },
+    {
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "canonical_url": "https://cs.cmu.edu/learn/index",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 60,
+      "published_at": "2026-11-30T10:40:55.296000-06:00",
+      "score": 3,
+      "category": "backend",
+      "why": "Free CS lectures, educational not technical shift",
+      "action": "skip"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "Copilot code review agents, incremental AI tooling",
+      "action": "skip"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "canonical_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "score": 6,
+      "category": "security",
+      "why": "GitHub private vuln reporting, good platform feature",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 163,
+      "published_at": "2026-11-30T04:25:25+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "S3 partial multipart reads enable streaming uploads",
+      "action": "learn"
+    },
+    {
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "canonical_url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 133,
+      "published_at": "2026-11-29T12:59:16+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "Networking research, not relevant to your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "canonical_url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 20,
+      "published_at": "2026-11-30T16:07:15.285000-06:00",
+      "score": 3,
+      "category": "testing",
+      "why": "Programming challenge event, no daily impact",
+      "action": "skip"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Enterprise AI marketing, no technical substance",
+      "action": "skip"
+    },
+    {
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "canonical_url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 59,
+      "published_at": "2026-11-30T00:21:05+00:00",
+      "score": 1,
+      "category": "devops",
+      "why": "Art history article, completely off-topic",
+      "action": "skip"
+    },
+    {
+      "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "canonical_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "score": 8,
+      "category": "devops",
+      "why": "New Vercel Firewall CLI primitive for your deployments",
+      "action": "learn"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "score": 5,
+      "category": "devops",
+      "why": "Desktop streaming for sandbox debugging; nice but not essential",
+      "action": "skip"
+    },
+    {
+      "title": "Vercel Connect adds a managed AWS connector",
+      "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "Managed AWS connector simplifies your Vercel+AWS backend integration",
+      "action": "learn"
+    },
+    {
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "canonical_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 5,
+      "category": "devops",
+      "why": "Sandbox lifecycle webhooks enable automation; niche utility",
+      "action": "skip"
+    },
+    {
+      "title": "Step 5 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "AI Gateway Step 5 release; unclear impact on your stack",
+      "action": "skip"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Opinion piece on AI control; no technical action needed",
+      "action": "skip"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "score": 2,
+      "category": "security",
+      "why": "Vendor case study, no technical substance for your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Show HN: Gully Cricket",
+      "url": "https://varun.ca/gully-cricket/",
+      "canonical_url": "https://varun.ca/gully-cricket",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 41,
+      "published_at": "2026-11-29T22:49:09+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Show HN side project, unrelated to React/TS/Node/Supabase work",
+      "action": "skip"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "canonical_url": "https://astral.sh/blog/ty-1.0",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 491,
+      "published_at": "2026-12-01T16:55:20+00:00"
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "canonical_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 262,
+      "published_at": "2026-12-01T19:07:37+00:00"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "canonical_url": "https://adventofcode.com/2026",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 747,
+      "published_at": "2026-11-30T04:16:45.487000-06:00"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "canonical_url": "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 1314,
+      "published_at": "2026-12-01T23:04:12+00:00"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "canonical_url": "https://aboutamazon.com/amazon-ergo",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 1132,
+      "published_at": "2026-12-01T17:52:30+00:00"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "canonical_url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 618,
+      "published_at": "2026-12-01T17:09:12+00:00"
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "canonical_url": "https://nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 257,
+      "published_at": "2026-12-01T23:09:16+00:00"
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "canonical_url": "https://argmin.net/p/cryptopocalypse",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 527,
+      "published_at": "2026-12-01T15:37:49+00:00"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "canonical_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 453,
+      "published_at": "2026-12-01T15:41:50+00:00"
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "canonical_url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 248,
+      "published_at": "2026-12-01T21:01:18+00:00"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "canonical_url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 352,
+      "published_at": "2026-12-01T16:27:59+00:00"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "canonical_url": "https://nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 289,
+      "published_at": "2026-12-01T17:56:29+00:00"
+    },
+    {
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "canonical_url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 305,
+      "published_at": "2026-12-01T17:14:13+00:00"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "canonical_url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 405,
+      "published_at": "2026-12-01T13:36:15+00:00"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "canonical_url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 182,
+      "published_at": "2026-12-01T20:39:45+00:00"
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "canonical_url": "https://hugo0.com/micromorts",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 324,
+      "published_at": "2026-12-01T14:13:59+00:00"
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "canonical_url": "https://adam.ci/train/goals-do-not-work",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 446,
+      "published_at": "2026-12-01T11:00:09+00:00"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "canonical_url": "https://hetzner.com/ai/inference-api",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 536,
+      "published_at": "2026-12-01T08:51:47+00:00"
+    },
+    {
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "canonical_url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 98,
+      "published_at": "2026-12-02T00:52:21+00:00"
+    },
+    {
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "canonical_url": "https://lucumr.pocoo.org/2026/11/28/bob",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 488,
+      "published_at": "2026-12-01T08:46:34+00:00"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 208,
+      "published_at": "2026-12-01T17:06:27+00:00"
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "canonical_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 175,
+      "published_at": "2026-12-01T17:52:57+00:00"
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "canonical_url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 95,
+      "published_at": "2026-12-01T21:20:01+00:00"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "canonical_url": "https://quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 124,
+      "published_at": "2026-12-01T18:05:55+00:00"
+    },
+    {
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "canonical_url": "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 322,
+      "published_at": "2026-12-01T08:18:00+00:00"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "canonical_url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 217,
+      "published_at": "2026-12-01T12:13:00+00:00"
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "canonical_url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 92,
+      "published_at": "2026-12-01T20:30:45+00:00"
+    },
+    {
+      "title": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "canonical_url": "https://sharamp.com/personal/moat",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T22:15:36+00:00"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "canonical_url": "https://cirg.org/statements/1",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 801,
+      "published_at": "2026-11-30T22:55:32+00:00"
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "canonical_url": "https://sltrib.com/annual-report-2026",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 85,
+      "published_at": "2026-12-01T21:14:21+00:00"
+    },
+    {
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "canonical_url": "https://lrb.co.uk/blog/2026/december/unnatural-maths",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T21:00:51+00:00"
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "canonical_url": "https://draftmux.raine.dev/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 199,
+      "published_at": "2026-12-01T11:29:50+00:00"
+    },
+    {
+      "title": "Best Buy putting 4k UHD discs back on store shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "canonical_url": "https://mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 689,
+      "published_at": "2026-11-30T22:58:26+00:00"
+    },
+    {
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "canonical_url": "https://github.com/Vinay-Umrethe/heretic",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 38,
+      "published_at": "2026-12-02T02:30:49+00:00"
+    },
+    {
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "canonical_url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 101,
+      "published_at": "2026-12-01T09:42:22.233000-06:00"
+    },
+    {
+      "title": "Amazon Ergo",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "canonical_url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 80,
+      "published_at": "2026-12-01T17:55:56+00:00"
+    },
+    {
+      "title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+      "url": "https://laravel.com/rust",
+      "canonical_url": "https://laravel.com/rust",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T17:39:16+00:00"
+    },
+    {
+      "title": "Clairic and Clairic-flash are now open-weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "canonical_url": "https://blog.cloudflare.com/open-clairic",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 303,
+      "published_at": "2026-12-01T03:08:58+00:00"
+    },
+    {
+      "title": "Vercel CI now supports public GitHub repositories",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T20:13:00+00:00"
+    },
+    {
+      "title": "Streamlined domain setup and overview page",
+      "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "canonical_url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T19:24:00+00:00"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "canonical_url": "https://adventofpuzzles.io/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 374,
+      "published_at": "2026-12-01T00:01:11+00:00"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 26,
+      "published_at": "2026-12-02T01:56:11+00:00"
+    },
+    {
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "canonical_url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 318,
+      "published_at": "2026-12-01T00:50:51+00:00"
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "canonical_url": "https://bagginsend.net/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 105,
+      "published_at": "2026-12-01T11:48:09+00:00"
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "canonical_url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "source": "rss:Kubernetes",
+      "sources": [
+        "rss:Kubernetes"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T18:00:00+00:00"
+    },
+    {
+      "title": "Pegasus spyware maker registers as a Canadian lobby",
+      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "canonical_url": "https://thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 155,
+      "published_at": "2026-12-01T06:46:14+00:00"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:30:00+00:00"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "canonical_url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 311,
+      "published_at": "2026-11-30T23:00:42+00:00"
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "canonical_url": "https://local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 209,
+      "published_at": "2026-12-01T02:45:29+00:00"
+    },
+    {
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:11:00+00:00"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "canonical_url": "https://blog.cloudflare.com/pq-is-still-safe",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 231,
+      "published_at": "2026-12-01T01:34:31+00:00"
+    },
+    {
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "canonical_url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 22,
+      "published_at": "2026-12-02T00:08:29+00:00"
+    },
+    {
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T15:00:00+00:00"
+    },
+    {
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T14:59:00+00:00"
+    },
+    {
+      "title": "age and post-quantum cryptography",
+      "url": "https://age-encryption.org/pq-warning",
+      "canonical_url": "https://age-encryption.org/pq-warning",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 49,
+      "published_at": "2026-12-01T08:56:05.712000-06:00"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "canonical_url": "https://bel.belfortlabs.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 256,
+      "published_at": "2026-11-30T22:27:19+00:00"
+    },
+    {
+      "title": "“…and the proof is checked in Lean”",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "canonical_url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 60,
+      "published_at": "2026-12-01T06:26:10.113000-06:00"
+    },
+    {
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "canonical_url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 146,
+      "published_at": "2026-12-01T00:27:51+00:00"
+    },
+    {
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com/",
+      "canonical_url": "https://tecolot.com/",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 18,
+      "published_at": "2026-12-01T14:14:09.002000-06:00"
+    },
+    {
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "canonical_url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 77,
+      "published_at": "2026-12-01T05:03:32+00:00"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "canonical_url": "https://adventofcode.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 422,
+      "published_at": "2026-11-30T11:52:50+00:00"
+    },
+    {
+      "title": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "canonical_url": "https://italiaciv.it/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 144,
+      "published_at": "2026-11-30T22:18:48+00:00"
+    },
+    {
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "canonical_url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "title": "Opus 5.5 is the most condescending model",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "canonical_url": "https://micjm.com/blog/opus-5.5-most-condescending",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 108,
+      "published_at": "2026-11-30T22:54:47+00:00"
+    },
+    {
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "canonical_url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 89,
+      "published_at": "2026-12-01T00:22:15+00:00"
+    },
+    {
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "canonical_url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 16,
+      "published_at": "2026-12-01T10:41:19.605000-06:00"
+    },
+    {
+      "title": "Introducing Laravel Rust",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "canonical_url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 7,
+      "published_at": "2026-12-01T17:33:38.027000-06:00"
+    },
+    {
+      "title": "NESDev Compo '26",
+      "url": "https://itch.io/jam/nesdev-compo-2026",
+      "canonical_url": "https://itch.io/jam/nesdev-compo-2026",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 5,
+      "published_at": "2026-12-01T20:15:26.547000-06:00"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "canonical_url": "https://rtfeldman.com/roc-0.1.0",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 179,
+      "published_at": "2026-11-30T06:52:37.778000-06:00"
+    },
+    {
+      "title": "Security Review now supports Deep Scans",
+      "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "canonical_url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "Vercel Egress Firewall is available in private beta",
+      "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "title": "Trace a recursive DNS lookup in your browser",
+      "url": "https://dunin.dundns.eu/",
+      "canonical_url": "https://dunin.dundns.eu/",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-01T05:56:10.571000-06:00"
+    },
+    {
+      "title": "A design for a mechanical computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "canonical_url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 9,
+      "published_at": "2026-12-01T08:34:46.375000-06:00"
+    },
+    {
+      "title": "Bring your own backend for Vercel Board",
+      "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "canonical_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T21:03:00+00:00"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "canonical_url": "https://orlp.net/blog/utf8-dfa",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 79,
+      "published_at": "2026-11-30T10:55:17.521000-06:00"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "canonical_url": "https://scottaaronson.blog/?p=10405",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 50,
+      "published_at": "2026-11-30T14:51:01.314000-06:00"
+    },
+    {
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "canonical_url": "https://cs.cmu.edu/learn/index",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 60,
+      "published_at": "2026-11-30T10:40:55.296000-06:00"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T17:30:00+00:00"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "canonical_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 163,
+      "published_at": "2026-11-30T04:25:25+00:00"
+    },
+    {
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "canonical_url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 133,
+      "published_at": "2026-11-29T12:59:16+00:00"
+    },
+    {
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "canonical_url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 20,
+      "published_at": "2026-11-30T16:07:15.285000-06:00"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "canonical_url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 59,
+      "published_at": "2026-11-30T00:21:05+00:00"
+    },
+    {
+      "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+      "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "canonical_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T05:00:00+00:00"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T05:00:00+00:00"
+    },
+    {
+      "title": "Vercel Connect adds a managed AWS connector",
+      "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "canonical_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Step 5 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "canonical_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Show HN: Gully Cricket",
+      "url": "https://varun.ca/gully-cricket/",
+      "canonical_url": "https://varun.ca/gully-cricket",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 41,
+      "published_at": "2026-11-29T22:49:09+00:00"
+    }
+  ],
+  "raw_responses": [
+    "[{\"id\":0,\"score\":2,\"category\":\"backend\",\"why\":\"Python tooling, not your TS/Node stack\",\"action\":\"skip\"},{\"id\":1,\"score\":4,\"category\":\"backend\",\"why\":\"ATProto beta; niche protocol, not your stack\",\"action\":\"skip\"},{\"id\":2,\"score\":1,\"category\":\"testing\",\"why\":\"Annual coding event, no technical shift\",\"action\":\"skip\"},{\"id\":3,\"score\":1,\"category\":\"backend\",\"why\":\"Business news, zero technical impact\",\"action\":\"skip\"},{\"id\":4,\"score\":5,\"category\":\"ai\",\"why\":\"New open-weights model; read-only for you\",\"action\":\"skip\"}]",
+    "[{\"id\":5,\"score\":1,\"category\":\"backend\",\"why\":\"Celebrity death, irrelevant to stack\",\"action\":\"skip\"},{\"id\":6,\"score\":1,\"category\":\"backend\",\"why\":\"Business figure death, not tech\",\"action\":\"skip\"},{\"id\":7,\"score\":2,\"category\":\"security\",\"why\":\"Likely crypto-market hype, not crypto primitives\",\"action\":\"skip\"},{\"id\":8,\"score\":3,\"category\":\"ai\",\"why\":\"Single vendor account issue, not generalizable\",\"action\":\"skip\"},{\"id\":9,\"score\":2,\"category\":\"backend\",\"why\":\"Gaming copyright law, no stack impact\",\"action\":\"skip\"}]",
+    "",
+    "[{\"id\":15,\"score\":1,\"category\":\"testing\",\"why\":\"Off-topic mortality viz\",\"action\":\"skip\"},{\"id\":16,\"score\":1,\"category\":\"backend\",\"why\":\"Productivity opinion, not tech\",\"action\":\"skip\"},{\"id\":17,\"score\":7,\"category\":\"ai\",\"why\":\"Cheap GPU inference on Hetzner\",\"action\":\"learn\"},{\"id\":18,\"score\":3,\"category\":\"security\",\"why\":\"Opinion on vuln FUD, no code impact\",\"action\":\"skip\"},{\"id\":19,\"score\":1,\"category\":\"backend\",\"why\":\"Unknown story, likely noise\",\"action\":\"skip\"}]",
+    "[{\"id\":20,\"score\":2,\"category\":\"ai\",\"why\":\"Biology research model, not your stack\",\"action\":\"skip\"},{\"id\":21,\"score\":4,\"category\":\"ai\",\"why\":\"Another open-weight model, no API change\",\"action\":\"skip\"},{\"id\":22,\"score\":2,\"category\":\"ai\",\"why\":\"Niche fine-tune, no adoption signal\",\"action\":\"skip\"},{\"id\":23,\"score\":1,\"category\":\"ai\",\"why\":\"Theoretical biology, zero code impact\",\"action\":\"skip\"},{\"id\":24,\"score\":3,\"category\":\"backend\",\"why\":\"C++ opinion piece, you write TypeScript\",\"action\":\"skip\"}]",
+    "",
+    "",
+    "",
+    "[{\"id\":40,\"score\":2,\"category\":\"frontend\",\"why\":\"Fun puzzles, not relevant to your stack\",\"action\":\"skip\"},{\"id\":41,\"score\":4,\"category\":\"ai\",\"why\":\"Opinion on AI art workflows, low signal\",\"action\":\"skip\"},{\"id\":42,\"score\":1,\"category\":\"backend\",\"why\":\"Medical trivia, zero dev relevance\",\"action\":\"skip\"},{\"id\":43,\"score\":2,\"category\":\"frontend\",\"why\":\"Likely personal blog, no technical value\",\"action\":\"skip\"},{\"id\":44,\"score\":7,\"category\":\"devops\",\"why\":\"PSI improves your K8s resource debugging\",\"action\":\"learn\"}]",
+    "[{\"id\":45,\"score\":2,\"category\":\"security\",\"why\":\"Political lobbying news, no code impact\",\"action\":\"skip\"},{\"id\":46,\"score\":4,\"category\":\"ai\",\"why\":\"AWS Bedrock agent update, not your stack\",\"action\":\"skip\"},{\"id\":47,\"score\":3,\"category\":\"ai\",\"why\":\"Partnership announcement, no technical primitive\",\"action\":\"skip\"},{\"id\":48,\"score\":1,\"category\":\"ai\",\"why\":\"Quantum research paper, far from production\",\"action\":\"skip\"},{\"id\":49,\"score\":2,\"category\":\"devops\",\"why\":\"FAA incident postmortem, not your infrastructure\",\"action\":\"skip\"}]",
+    "[{\"id\":50,\"score\":3,\"category\":\"devops\",\"why\":\"AWS compliance service; not your stack\",\"action\":\"skip\"},{\"id\":51,\"score\":4,\"category\":\"security\",\"why\":\"PQC discussion, no immediate code impact\",\"action\":\"skip\"},{\"id\":52,\"score\":3,\"category\":\"devops\",\"why\":\"AWS supply-chain preview; not your tooling\",\"action\":\"skip\"},{\"id\":53,\"score\":3,\"category\":\"ai\",\"why\":\"Another Bedrock model; not your runtime\",\"action\":\"skip\"},{\"id\":54,\"score\":3,\"category\":\"ai\",\"why\":\"AWS agent governance; irrelevant to you\",\"action\":\"skip\"}]",
+    "[{\"id\":55,\"score\":4,\"category\":\"ai\",\"why\":\"Bedrock AgentCore runtime update; only relevant if you use AWS AI agents\",\"action\":\"skip\"},{\"id\":56,\"score\":4,\"category\":\"ai\",\"why\":\"Cost visibility for Bedrock agents; incremental ops improvement\",\"action\":\"skip\"},{\"id\":57,\"score\":5,\"category\":\"ai\",\"why\":\"Claude agents on Bedrock preview; notable if you're on AWS AI stack\",\"action\":\"skip\"},{\"id\":58,\"score\":1,\"category\":\"ai\",\"why\":\"GPT-6 doesn't exist; likely hallucinated/misleading announcement\",\"action\":\"skip\"},{\"id\":59,\"score\":4,\"category\":\"ai\",\"why\":\"Third-party guardrails for Bedrock; niche policy feature\",\"action\":\"skip\"}]",
+    "[{\"id\":60,\"score\":2,\"category\":\"devops\",\"why\":\"Irrelevant to your stack; home networking tip\",\"action\":\"skip\"},{\"id\":61,\"score\":5,\"category\":\"security\",\"why\":\"AWS Private CA niche; only if you manage certs\",\"action\":\"skip\"},{\"id\":62,\"score\":5,\"category\":\"backend\",\"why\":\"Athena/DuckDB preview; not your Postgres/Supabase stack\",\"action\":\"skip\"},{\"id\":63,\"score\":6,\"category\":\"security\",\"why\":\"age tool + PQC discussion; awareness only\",\"action\":\"skip\"},{\"id\":64,\"score\":4,\"category\":\"ai\",\"why\":\"Research demo; homomorphic encryption too slow for prod\",\"action\":\"skip\"}]",
+    "[{\"id\":65,\"score\":3,\"category\":\"backend\",\"why\":\"Formal verification, not your stack\",\"action\":\"skip\"},{\"id\":66,\"score\":1,\"category\":\"frontend\",\"why\":\"Historical trivia, irrelevant\",\"action\":\"skip\"},{\"id\":67,\"score\":4,\"category\":\"devops\",\"why\":\"Another macOS terminal, low adoption\",\"action\":\"skip\"},{\"id\":68,\"score\":8,\"category\":\"security\",\"why\":\"WebP redaction flaw leaks cropped data\",\"action\":\"learn\"},{\"id\":69,\"score\":2,\"category\":\"testing\",\"why\":\"Annual coding puzzle, not a shift\",\"action\":\"skip\"}]",
+    "[{\"id\":70,\"score\":3,\"category\":\"backend\",\"why\":\"Unclear project, no stack relevance\",\"action\":\"skip\"},{\"id\":71,\"score\":5,\"category\":\"ai\",\"why\":\"AI Gateway BYOK fallback, niche infra\",\"action\":\"skip\"},{\"id\":72,\"score\":2,\"category\":\"ai\",\"why\":\"Model personality opinion, not actionable\",\"action\":\"skip\"},{\"id\":73,\"score\":1,\"category\":\"ai\",\"why\":\"Speculative clickbait, no technical substance\",\"action\":\"skip\"},{\"id\":74,\"score\":6,\"category\":\"testing\",\"why\":\"Mutation testing discussion, niche practice\",\"action\":\"skip\"}]",
+    "[{\"id\":75,\"score\":2,\"category\":\"backend\",\"why\":\"PHP/Rust bridge irrelevant to your TS/Node stack\",\"action\":\"skip\"},{\"id\":76,\"score\":1,\"category\":\"backend\",\"why\":\"Retro console dev, zero relevance to your work\",\"action\":\"skip\"},{\"id\":77,\"score\":4,\"category\":\"backend\",\"why\":\"New language Roc, but not targeting your stack\",\"action\":\"skip\"},{\"id\":78,\"score\":5,\"category\":\"security\",\"why\":\"Security scanner update, incremental for your pipelines\",\"action\":\"skip\"},{\"id\":79,\"score\":4,\"category\":\"ai\",\"why\":\"AI model release, not a primitive you'd adopt\",\"action\":\"skip\"}]",
+    "[{\"id\":80,\"score\":7,\"category\":\"devops\",\"why\":\"new Vercel egress control for serverless functions\",\"action\":\"aware\"},{\"id\":81,\"score\":4,\"category\":\"devops\",\"why\":\"browser DNS debugging tool, niche utility\",\"action\":\"skip\"},{\"id\":82,\"score\":1,\"category\":\"backend\",\"why\":\"mechanical computer design, not relevant\",\"action\":\"skip\"},{\"id\":83,\"score\":6,\"category\":\"devops\",\"why\":\"Vercel dashboard adds custom backend support\",\"action\":\"skip\"},{\"id\":84,\"score\":5,\"category\":\"backend\",\"why\":\"optimized UTF-8 parsing algorithm, incremental\",\"action\":\"skip\"}]",
+    "[{\"id\":85,\"score\":2,\"category\":\"backend\",\"why\":\"Vague title, no actionable tech signal\",\"action\":\"skip\"},{\"id\":86,\"score\":3,\"category\":\"backend\",\"why\":\"Free CS lectures, educational not technical shift\",\"action\":\"skip\"},{\"id\":87,\"score\":5,\"category\":\"ai\",\"why\":\"Copilot code review agents, incremental AI tooling\",\"action\":\"skip\"},{\"id\":88,\"score\":6,\"category\":\"security\",\"why\":\"GitHub private vuln reporting, good platform feature\",\"action\":\"skip\"},{\"id\":89,\"score\":7,\"category\":\"backend\",\"why\":\"S3 partial multipart reads enable streaming uploads\",\"action\":\"learn\"}]",
+    "[{\"id\":90,\"score\":2,\"category\":\"devops\",\"why\":\"Networking research, not relevant to your stack\",\"action\":\"skip\"},{\"id\":91,\"score\":3,\"category\":\"testing\",\"why\":\"Programming challenge event, no daily impact\",\"action\":\"skip\"},{\"id\":92,\"score\":2,\"category\":\"ai\",\"why\":\"Enterprise AI marketing, no technical substance\",\"action\":\"skip\"},{\"id\":93,\"score\":1,\"category\":\"devops\",\"why\":\"Art history article, completely off-topic\",\"action\":\"skip\"},{\"id\":94,\"score\":8,\"category\":\"devops\",\"why\":\"New Vercel Firewall CLI primitive for your deployments\",\"action\":\"learn\"}]",
+    "[{\"id\":95,\"score\":5,\"category\":\"devops\",\"why\":\"Desktop streaming for sandbox debugging; nice but not essential\",\"action\":\"skip\"},{\"id\":96,\"score\":7,\"category\":\"backend\",\"why\":\"Managed AWS connector simplifies your Vercel+AWS backend integration\",\"action\":\"learn\"},{\"id\":97,\"score\":5,\"category\":\"devops\",\"why\":\"Sandbox lifecycle webhooks enable automation; niche utility\",\"action\":\"skip\"},{\"id\":98,\"score\":4,\"category\":\"ai\",\"why\":\"AI Gateway Step 5 release; unclear impact on your stack\",\"action\":\"skip\"},{\"id\":99,\"score\":2,\"category\":\"ai\",\"why\":\"Opinion piece on AI control; no technical action needed\",\"action\":\"skip\"}]",
+    "[{\"id\":100,\"score\":2,\"category\":\"security\",\"why\":\"Vendor case study, no technical substance for your stack\",\"action\":\"skip\"},{\"id\":101,\"score\":2,\"category\":\"frontend\",\"why\":\"Show HN side project, unrelated to React/TS/Node/Supabase work\",\"action\":\"skip\"}]"
+  ]
+}
