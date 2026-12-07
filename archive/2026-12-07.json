@@ -1,0 +1,2293 @@
+{
+  "run_at": "2026-12-07T20:43:19.114086+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "counts": {
+    "candidates": 83,
+    "scored": 83,
+    "selected": 6
+  },
+  "selected": [
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "canonical_url": "https://int08h.com/post/p-256-obituary",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 165,
+      "published_at": "2026-12-07T13:02:00+00:00",
+      "score": 8,
+      "category": "security",
+      "why": "P-256 deprecation affects your TLS/JWT stack",
+      "action": "aware"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "canonical_url": "https://int08h.com/post/how-cooked-are-your-keys",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 28,
+      "published_at": "2026-12-07T04:03:24.094000-06:00",
+      "score": 8,
+      "category": "security",
+      "why": "P-256 curve potentially compromised, affects TLS/JWT",
+      "action": "aware"
+    },
+    {
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "canonical_url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 103,
+      "published_at": "2026-12-06T19:50:02+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "SQLite maintenance shift affects ecosystem",
+      "action": "aware"
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "canonical_url": "https://githubstatus.com/incidents/53t083fsgv4t",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 32,
+      "published_at": "2026-12-07T19:30:37+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "new GitHub Actions primitives for your CI/CD",
+      "action": "learn"
+    },
+    {
+      "title": "Workflow SDK adds durable rate limits",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "canonical_url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-08T01:00:00+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "Durable rate limits = new backend primitive",
+      "action": "learn"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "New Vercel sandbox streaming primitive for debugging",
+      "action": "learn"
+    }
+  ],
+  "scored": [
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "canonical_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 140,
+      "published_at": "2026-12-07T16:54:26+00:00",
+      "score": 3,
+      "category": "devops",
+      "why": "GitHub platform opinion, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "I Found an RCE on www.google.com",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "canonical_url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 115,
+      "published_at": "2026-12-07T05:58:00.687000-06:00",
+      "score": 4,
+      "category": "security",
+      "why": "Google.com RCE, not your dependencies",
+      "action": "skip"
+    },
+    {
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "canonical_url": "https://unseen-japan.com/karte-data-leak-japan-banks",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 98,
+      "published_at": "2026-12-06T22:59:51+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Marketing tool leak in Japan, irrelevant",
+      "action": "skip"
+    },
+    {
+      "title": "Security Incident Follow-Up",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "canonical_url": "https://hex.pm/blog/security-incident-follow-up",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 13,
+      "published_at": "2026-12-07T10:25:49.042000-06:00",
+      "score": 2,
+      "category": "security",
+      "why": "Generic incident follow-up, low signal",
+      "action": "skip"
+    },
+    {
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "canonical_url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 103,
+      "published_at": "2026-12-06T19:50:02+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "SQLite maintenance shift affects ecosystem",
+      "action": "aware"
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "canonical_url": "https://materia-ui.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 636,
+      "published_at": "2026-12-07T14:32:15+00:00",
+      "score": 3,
+      "category": "frontend",
+      "why": "Novelty FF7-themed component lib; not a standard primitive",
+      "action": "skip"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "canonical_url": "https://news.ycombinator.com/item?id=50795410",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 444,
+      "published_at": "2026-12-07T14:06:55+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Breach notification discussion; no code change required",
+      "action": "skip"
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "canonical_url": "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 479,
+      "published_at": "2026-12-07T11:35:17+00:00",
+      "score": 4,
+      "category": "security",
+      "why": "TeamViewer vuln; not in your React/Node/Supabase dep chain",
+      "action": "skip"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "canonical_url": "https://jakobmaier.at/posts/off-grid-lora-in-the-alps",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 426,
+      "published_at": "2026-12-07T10:46:20+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "LoRa hardware/IoT project; off-topic for your stack",
+      "action": "skip"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "canonical_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 225,
+      "published_at": "2026-12-07T17:00:54+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "Vibecoding trend piece; no actionable tool or primitive",
+      "action": "skip"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "canonical_url": "https://chetaslua.github.io/pelican-ride",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 676,
+      "published_at": "2026-12-07T03:41:28+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "fun ASCII demo, no practical use",
+      "action": "skip"
+    },
+    {
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "canonical_url": "https://obdev.at/products/littlesnitch/index.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 178,
+      "published_at": "2026-12-07T16:35:15+00:00",
+      "score": 4,
+      "category": "devops",
+      "why": "macOS firewall update, minor",
+      "action": "skip"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "canonical_url": "https://matduggan.com/so-all-software-is-free-as-in-money-now",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 369,
+      "published_at": "2026-12-07T08:43:46+00:00",
+      "score": 3,
+      "category": "backend",
+      "why": "opinion piece on software pricing",
+      "action": "skip"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "canonical_url": "https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 255,
+      "published_at": "2026-12-07T12:12:10+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "business news, irrelevant to stack",
+      "action": "skip"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "canonical_url": "https://vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 132,
+      "published_at": "2026-12-07T16:44:34+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "psychology article, not technical",
+      "action": "skip"
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "canonical_url": "https://wasmdroid.dev/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 273,
+      "published_at": "2026-12-07T09:06:27+00:00",
+      "score": 3,
+      "category": "frontend",
+      "why": "WASM Android demo; no impact on your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "canonical_url": "https://arxiv.org/abs/2612.07426",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 130,
+      "published_at": "2026-12-07T16:26:54+00:00",
+      "score": 4,
+      "category": "security",
+      "why": "Proxy infrastructure deep dive; awareness only",
+      "action": "skip"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "canonical_url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 102,
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Personal math blog; zero technical relevance",
+      "action": "skip"
+    },
+    {
+      "title": "Workflow SDK adds durable rate limits",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "canonical_url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-08T01:00:00+00:00",
+      "score": 7,
+      "category": "backend",
+      "why": "Durable rate limits = new backend primitive",
+      "action": "learn"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "canonical_url": "https://int08h.com/post/p-256-obituary",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 165,
+      "published_at": "2026-12-07T13:02:00+00:00",
+      "score": 8,
+      "category": "security",
+      "why": "P-256 deprecation affects your TLS/JWT stack",
+      "action": "aware"
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "canonical_url": "https://thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 92,
+      "published_at": "2026-12-07T18:47:02+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Education policy, not stack-relevant",
+      "action": "skip"
+    },
+    {
+      "title": "Bento: Take Software Apart",
+      "url": "https://takeitapart.app/",
+      "canonical_url": "https://takeitapart.app/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T15:30:00+00:00",
+      "score": 6,
+      "category": "devops",
+      "why": "Software analysis tool, incremental utility",
+      "action": "skip"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "canonical_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 126,
+      "published_at": "2026-12-07T15:19:41+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Regulatory probe, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "canonical_url": "https://wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 170,
+      "published_at": "2026-12-07T12:18:03+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Corporate news, off-topic for devs",
+      "action": "skip"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "canonical_url": "https://math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 476,
+      "published_at": "2026-12-07T01:58:58+00:00",
+      "score": 4,
+      "category": "testing",
+      "why": "Formal math proof, niche not applicable",
+      "action": "skip"
+    },
+    {
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "canonical_url": "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 140,
+      "published_at": "2026-12-07T13:37:15+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Cultural opinion piece, no technical impact",
+      "action": "skip"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "canonical_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 732,
+      "published_at": "2026-12-06T20:21:36+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Political drama around Nvidia, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "canonical_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 561,
+      "published_at": "2026-12-06T22:53:09+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "May affect Anthropic API token costs",
+      "action": "skip"
+    },
+    {
+      "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died",
+      "url": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "canonical_url": "https://thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 85,
+      "published_at": "2026-12-07T17:05:07+00:00",
+      "score": 1,
+      "category": "ai",
+      "why": "Business/legal news, irrelevant to stack",
+      "action": "skip"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "canonical_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 226,
+      "published_at": "2026-12-07T07:08:03+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Algorithm deep-dive, not applicable daily",
+      "action": "skip"
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "canonical_url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 138,
+      "published_at": "2026-12-07T11:53:21+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Pure math result, no impact on stack",
+      "action": "skip"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "canonical_url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 309,
+      "published_at": "2026-12-07T03:31:52+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "CAD tool release, unrelated to web stack",
+      "action": "skip"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "canonical_url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 73,
+      "published_at": "2026-12-07T17:37:36+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Opinion thread, no technical signal",
+      "action": "skip"
+    },
+    {
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T19:00:00+00:00",
+      "score": 4,
+      "category": "devops",
+      "why": "AWS observability feature, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "canonical_url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 468,
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Policy discussion, no code change required",
+      "action": "skip"
+    },
+    {
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "canonical_url": "https://lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 230,
+      "published_at": "2026-12-07T03:19:31+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Personal bounty hunt, no stack relevance",
+      "action": "skip"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "canonical_url": "https://helsinki.catjam.fi/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 123,
+      "published_at": "2026-12-07T09:06:16+00:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Cool 3D demo, not applicable to your work",
+      "action": "skip"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Copilot pricing/marketing claim, no new primitive",
+      "action": "skip"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "canonical_url": "https://cohere.com/blog/transcribe-2",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 37,
+      "published_at": "2026-12-07T19:49:54+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "Open-weight STT model; niche, not your daily stack",
+      "action": "skip"
+    },
+    {
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T15:43:00+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "AWS console refresh, no API change for you",
+      "action": "skip"
+    },
+    {
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "canonical_url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 294,
+      "published_at": "2026-12-06T22:32:45+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Model behavior observation, not a new primitive",
+      "action": "skip"
+    },
+    {
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T15:11:00+00:00",
+      "score": 6,
+      "category": "ai",
+      "why": "Bedrock web search for OpenAI models; not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "canonical_url": "https://doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 105,
+      "published_at": "2026-12-07T08:28:33+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "Hardware benchmark comparison, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "canonical_url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 250,
+      "published_at": "2026-12-06T23:45:32+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "Business metric opinion piece, not technical",
+      "action": "skip"
+    },
+    {
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T14:35:00+00:00",
+      "score": 5,
+      "category": "devops",
+      "why": "Valkey durability in EU Sovereign Cloud only",
+      "action": "skip"
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "canonical_url": "https://githubstatus.com/incidents/53t083fsgv4t",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 32,
+      "published_at": "2026-12-07T19:30:37+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "new GitHub Actions primitives for your CI/CD",
+      "action": "learn"
+    },
+    {
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "canonical_url": "https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 284,
+      "published_at": "2026-12-06T20:48:15+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "political news, irrelevant to your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "canonical_url": "https://cnas.org/publications/reports/sovereign-agents",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 144,
+      "published_at": "2026-12-07T03:10:45+00:00",
+      "score": 3,
+      "category": "ai",
+      "why": "AI safety opinion, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "canonical_url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 250,
+      "published_at": "2026-12-06T21:26:22+00:00",
+      "score": 5,
+      "category": "ai",
+      "why": "local medical AI tutorial, model release only",
+      "action": "skip"
+    },
+    {
+      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "canonical_url": "https://inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T03:57:18+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "startup lawsuit, no technical relevance",
+      "action": "skip"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "canonical_url": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 239,
+      "published_at": "2026-12-06T21:33:36+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "Hardware firmware irrelevant to your stack",
+      "action": "skip"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "canonical_url": "https://ecdlp.live/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 290,
+      "published_at": "2026-12-06T17:44:04+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "Theoretical crypto, no practical impact",
+      "action": "skip"
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "canonical_url": "https://raemond.com/enigma",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 163,
+      "published_at": "2026-12-06T21:36:50+00:00",
+      "score": 2,
+      "category": "security",
+      "why": "Historical crypto walkthrough, not applicable",
+      "action": "skip"
+    },
+    {
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "canonical_url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T00:02:37+00:00",
+      "score": 2,
+      "category": "devops",
+      "why": "Space infra opinion, not your runtime",
+      "action": "skip"
+    },
+    {
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "canonical_url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 31,
+      "published_at": "2026-12-07T07:32:28.079000-06:00",
+      "score": 2,
+      "category": "frontend",
+      "why": "Font/AI readability opinion piece",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "AWS Connect update, not in your stack",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "score": 2,
+      "category": "backend",
+      "why": "Another AWS Connect feature, irrelevant",
+      "action": "skip"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "score": 7,
+      "category": "devops",
+      "why": "New Vercel sandbox streaming primitive for debugging",
+      "action": "learn"
+    },
+    {
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "canonical_url": "https://connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 97,
+      "published_at": "2026-12-06T23:06:06+00:00",
+      "score": 3,
+      "category": "backend",
+      "why": "Legal dispute over Google reviews, no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "canonical_url": "https://int08h.com/post/how-cooked-are-your-keys",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 28,
+      "published_at": "2026-12-07T04:03:24.094000-06:00",
+      "score": 8,
+      "category": "security",
+      "why": "P-256 curve potentially compromised, affects TLS/JWT",
+      "action": "aware"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "canonical_url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 115,
+      "published_at": "2026-12-06T20:02:17+00:00",
+      "score": 5,
+      "category": "security",
+      "why": "Honeypot insights; incremental security learning",
+      "action": "skip"
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "canonical_url": "https://studybolt.ai/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 103,
+      "published_at": "2026-12-06T20:59:31+00:00",
+      "score": 2,
+      "category": "ai",
+      "why": "AI study tool aggregator; not relevant to stack",
+      "action": "skip"
+    },
+    {
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "canonical_url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 148,
+      "published_at": "2026-12-06T16:38:31+00:00",
+      "score": 1,
+      "category": "devops",
+      "why": "Retro hardware usage; off-topic for daily work",
+      "action": "skip"
+    },
+    {
+      "title": "Economics be damned",
+      "url": "https://blog.happyfellow.dev/economics-be-damned/",
+      "canonical_url": "https://blog.happyfellow.dev/economics-be-damned",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 22,
+      "published_at": "2026-12-07T05:00:16.632000-06:00",
+      "score": 3,
+      "category": "backend",
+      "why": "Opinion piece on economics; no technical shift",
+      "action": "skip"
+    },
+    {
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "canonical_url": "https://refactoringenglish.com/blog/tech-stack-first-book",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 11,
+      "published_at": "2026-12-07T09:58:54.507000-06:00",
+      "score": 2,
+      "category": "devops",
+      "why": "Personal book-writing toolchain; not broadly applicable",
+      "action": "skip"
+    },
+    {
+      "title": "John Scalzi – Five Years a Church Owner",
+      "url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/",
+      "canonical_url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 83,
+      "published_at": "2026-12-06T20:16:22+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "personal blog, irrelevant",
+      "action": "skip"
+    },
+    {
+      "title": "Document Everything",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "canonical_url": "https://gracefulliberty.com/articles/document-everything",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 13,
+      "published_at": "2026-12-07T07:58:27.076000-06:00",
+      "score": 4,
+      "category": "devops",
+      "why": "generic doc advice",
+      "action": "skip"
+    },
+    {
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+      "canonical_url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-07T06:34:03.756000-06:00",
+      "score": 2,
+      "category": "backend",
+      "why": "community chatter",
+      "action": "skip"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 99,
+      "published_at": "2026-12-06T17:08:35+00:00",
+      "score": 6,
+      "category": "ai",
+      "why": "new Gemini API primitive",
+      "action": "skip"
+    },
+    {
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "canonical_url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 10,
+      "published_at": "2026-12-07T08:08:49.717000-06:00",
+      "score": 3,
+      "category": "backend",
+      "why": "formal verification research",
+      "action": "skip"
+    },
+    {
+      "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+      "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "canonical_url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 10,
+      "published_at": "2026-12-07T02:50:45.271000-06:00",
+      "score": 2,
+      "category": "backend",
+      "why": "AoC puzzle flex, not production relevant",
+      "action": "skip"
+    },
+    {
+      "title": "The command element",
+      "url": "https://heydonworks.com/article/the-command-element/",
+      "canonical_url": "https://heydonworks.com/article/the-command-element",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 5,
+      "published_at": "2026-12-07T03:57:31.495000-06:00",
+      "score": 3,
+      "category": "frontend",
+      "why": "Obscure HTML element, no adoption signal",
+      "action": "skip"
+    },
+    {
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "canonical_url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 24,
+      "published_at": "2026-12-06T12:51:47.684000-06:00",
+      "score": 6,
+      "category": "backend",
+      "why": "Good discussion on error-handling patterns",
+      "action": "skip"
+    },
+    {
+      "title": "Create your own TLA+ tools",
+      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
+      "canonical_url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-06T17:25:42.369000-06:00",
+      "score": 3,
+      "category": "backend",
+      "why": "TLA+ niche, not your daily stack",
+      "action": "skip"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "canonical_url": "https://orlp.net/blog/utf8-dfa",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 33,
+      "published_at": "2026-12-06T12:55:15+00:00",
+      "score": 4,
+      "category": "backend",
+      "why": "UTF-8 automaton improvement, incremental",
+      "action": "skip"
+    },
+    {
+      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "canonical_url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 16,
+      "published_at": "2026-12-06T10:56:33.849000-06:00",
+      "score": 3,
+      "category": "security",
+      "why": "CPU bug; cloud vendors handle mitigation",
+      "action": "skip"
+    },
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "canonical_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 23,
+      "published_at": "2026-12-06T05:46:49.032000-06:00",
+      "score": 2,
+      "category": "ai",
+      "why": "Hardware ML perf gap; not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "canonical_url": "https://nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 48,
+      "published_at": "2026-12-06T02:29:31+00:00",
+      "score": 1,
+      "category": "backend",
+      "why": "Education funding program; irrelevant to coding",
+      "action": "skip"
+    },
+    {
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "canonical_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T21:22:00+00:00",
+      "score": 4,
+      "category": "frontend",
+      "why": "Amazon design system update; minor token change",
+      "action": "skip"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "score": 3,
+      "category": "security",
+      "why": "AI vendor crypto statement; no code impact",
+      "action": "skip"
+    },
+    {
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T22:55:00+00:00",
+      "score": 3,
+      "category": "devops",
+      "why": "AWS networking GA, not your stack",
+      "action": "skip"
+    },
+    {
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T21:43:00+00:00",
+      "score": 4,
+      "category": "ai",
+      "why": "Another Bedrock model, incremental",
+      "action": "skip"
+    },
+    {
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "canonical_url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 44,
+      "published_at": "2026-12-05T11:25:59+00:00",
+      "score": 6,
+      "category": "backend",
+      "why": "SIMD ASCII validation perf gains",
+      "action": "skip"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "canonical_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 140,
+      "published_at": "2026-12-07T16:54:26+00:00"
+    },
+    {
+      "title": "I Found an RCE on www.google.com",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "canonical_url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 115,
+      "published_at": "2026-12-07T05:58:00.687000-06:00"
+    },
+    {
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "canonical_url": "https://unseen-japan.com/karte-data-leak-japan-banks",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 98,
+      "published_at": "2026-12-06T22:59:51+00:00"
+    },
+    {
+      "title": "Security Incident Follow-Up",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "canonical_url": "https://hex.pm/blog/security-incident-follow-up",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 13,
+      "published_at": "2026-12-07T10:25:49.042000-06:00"
+    },
+    {
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "canonical_url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "lobsters"
+      ],
+      "engagement": 103,
+      "published_at": "2026-12-06T19:50:02+00:00"
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "canonical_url": "https://materia-ui.com/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 636,
+      "published_at": "2026-12-07T14:32:15+00:00"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "canonical_url": "https://news.ycombinator.com/item?id=50795410",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 444,
+      "published_at": "2026-12-07T14:06:55+00:00"
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "canonical_url": "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 479,
+      "published_at": "2026-12-07T11:35:17+00:00"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "canonical_url": "https://jakobmaier.at/posts/off-grid-lora-in-the-alps",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 426,
+      "published_at": "2026-12-07T10:46:20+00:00"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "canonical_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 225,
+      "published_at": "2026-12-07T17:00:54+00:00"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "canonical_url": "https://chetaslua.github.io/pelican-ride",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 676,
+      "published_at": "2026-12-07T03:41:28+00:00"
+    },
+    {
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "canonical_url": "https://obdev.at/products/littlesnitch/index.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 178,
+      "published_at": "2026-12-07T16:35:15+00:00"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "canonical_url": "https://matduggan.com/so-all-software-is-free-as-in-money-now",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 369,
+      "published_at": "2026-12-07T08:43:46+00:00"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "canonical_url": "https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 255,
+      "published_at": "2026-12-07T12:12:10+00:00"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "canonical_url": "https://vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 132,
+      "published_at": "2026-12-07T16:44:34+00:00"
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "canonical_url": "https://wasmdroid.dev/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 273,
+      "published_at": "2026-12-07T09:06:27+00:00"
+    },
+    {
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "canonical_url": "https://arxiv.org/abs/2612.07426",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 130,
+      "published_at": "2026-12-07T16:26:54+00:00"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "canonical_url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 102,
+      "published_at": "2026-12-07T18:46:09+00:00"
+    },
+    {
+      "title": "Workflow SDK adds durable rate limits",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "canonical_url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-08T01:00:00+00:00"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "canonical_url": "https://int08h.com/post/p-256-obituary",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 165,
+      "published_at": "2026-12-07T13:02:00+00:00"
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "canonical_url": "https://thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 92,
+      "published_at": "2026-12-07T18:47:02+00:00"
+    },
+    {
+      "title": "Bento: Take Software Apart",
+      "url": "https://takeitapart.app/",
+      "canonical_url": "https://takeitapart.app/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T15:30:00+00:00"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "canonical_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 126,
+      "published_at": "2026-12-07T15:19:41+00:00"
+    },
+    {
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "canonical_url": "https://wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 170,
+      "published_at": "2026-12-07T12:18:03+00:00"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "canonical_url": "https://math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 476,
+      "published_at": "2026-12-07T01:58:58+00:00"
+    },
+    {
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "canonical_url": "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 140,
+      "published_at": "2026-12-07T13:37:15+00:00"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "canonical_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 732,
+      "published_at": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "canonical_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 561,
+      "published_at": "2026-12-06T22:53:09+00:00"
+    },
+    {
+      "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died",
+      "url": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "canonical_url": "https://thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 85,
+      "published_at": "2026-12-07T17:05:07+00:00"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "canonical_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 226,
+      "published_at": "2026-12-07T07:08:03+00:00"
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "canonical_url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 138,
+      "published_at": "2026-12-07T11:53:21+00:00"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "canonical_url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 309,
+      "published_at": "2026-12-07T03:31:52+00:00"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "canonical_url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 73,
+      "published_at": "2026-12-07T17:37:36+00:00"
+    },
+    {
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T19:00:00+00:00"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "canonical_url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 468,
+      "published_at": "2026-12-06T20:29:13+00:00"
+    },
+    {
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "canonical_url": "https://lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 230,
+      "published_at": "2026-12-07T03:19:31+00:00"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "canonical_url": "https://helsinki.catjam.fi/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 123,
+      "published_at": "2026-12-07T09:06:16+00:00"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "rss:GitHub",
+      "sources": [
+        "rss:GitHub"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T16:54:29+00:00"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "canonical_url": "https://cohere.com/blog/transcribe-2",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 37,
+      "published_at": "2026-12-07T19:49:54+00:00"
+    },
+    {
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T15:43:00+00:00"
+    },
+    {
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "canonical_url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 294,
+      "published_at": "2026-12-06T22:32:45+00:00"
+    },
+    {
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T15:11:00+00:00"
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "canonical_url": "https://doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 105,
+      "published_at": "2026-12-07T08:28:33+00:00"
+    },
+    {
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "canonical_url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 250,
+      "published_at": "2026-12-06T23:45:32+00:00"
+    },
+    {
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T14:35:00+00:00"
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "canonical_url": "https://githubstatus.com/incidents/53t083fsgv4t",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 32,
+      "published_at": "2026-12-07T19:30:37+00:00"
+    },
+    {
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "canonical_url": "https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 284,
+      "published_at": "2026-12-06T20:48:15+00:00"
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "canonical_url": "https://cnas.org/publications/reports/sovereign-agents",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 144,
+      "published_at": "2026-12-07T03:10:45+00:00"
+    },
+    {
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "canonical_url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 250,
+      "published_at": "2026-12-06T21:26:22+00:00"
+    },
+    {
+      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "canonical_url": "https://inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T03:57:18+00:00"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "canonical_url": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 239,
+      "published_at": "2026-12-06T21:33:36+00:00"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "canonical_url": "https://ecdlp.live/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 290,
+      "published_at": "2026-12-06T17:44:04+00:00"
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "canonical_url": "https://raemond.com/enigma",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 163,
+      "published_at": "2026-12-06T21:36:50+00:00"
+    },
+    {
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "canonical_url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 127,
+      "published_at": "2026-12-07T00:02:37+00:00"
+    },
+    {
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "canonical_url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 31,
+      "published_at": "2026-12-07T07:32:28.079000-06:00"
+    },
+    {
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "canonical_url": "https://connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 97,
+      "published_at": "2026-12-06T23:06:06+00:00"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "canonical_url": "https://int08h.com/post/how-cooked-are-your-keys",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 28,
+      "published_at": "2026-12-07T04:03:24.094000-06:00"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "canonical_url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 115,
+      "published_at": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "canonical_url": "https://studybolt.ai/",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 103,
+      "published_at": "2026-12-06T20:59:31+00:00"
+    },
+    {
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "canonical_url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 148,
+      "published_at": "2026-12-06T16:38:31+00:00"
+    },
+    {
+      "title": "Economics be damned",
+      "url": "https://blog.happyfellow.dev/economics-be-damned/",
+      "canonical_url": "https://blog.happyfellow.dev/economics-be-damned",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 22,
+      "published_at": "2026-12-07T05:00:16.632000-06:00"
+    },
+    {
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "canonical_url": "https://refactoringenglish.com/blog/tech-stack-first-book",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 11,
+      "published_at": "2026-12-07T09:58:54.507000-06:00"
+    },
+    {
+      "title": "John Scalzi – Five Years a Church Owner",
+      "url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/",
+      "canonical_url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 83,
+      "published_at": "2026-12-06T20:16:22+00:00"
+    },
+    {
+      "title": "Document Everything",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "canonical_url": "https://gracefulliberty.com/articles/document-everything",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 13,
+      "published_at": "2026-12-07T07:58:27.076000-06:00"
+    },
+    {
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+      "canonical_url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-07T06:34:03.756000-06:00"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 99,
+      "published_at": "2026-12-06T17:08:35+00:00"
+    },
+    {
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "canonical_url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 10,
+      "published_at": "2026-12-07T08:08:49.717000-06:00"
+    },
+    {
+      "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+      "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "canonical_url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 10,
+      "published_at": "2026-12-07T02:50:45.271000-06:00"
+    },
+    {
+      "title": "The command element",
+      "url": "https://heydonworks.com/article/the-command-element/",
+      "canonical_url": "https://heydonworks.com/article/the-command-element",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 5,
+      "published_at": "2026-12-07T03:57:31.495000-06:00"
+    },
+    {
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "canonical_url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 24,
+      "published_at": "2026-12-06T12:51:47.684000-06:00"
+    },
+    {
+      "title": "Create your own TLA+ tools",
+      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
+      "canonical_url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 14,
+      "published_at": "2026-12-06T17:25:42.369000-06:00"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "canonical_url": "https://orlp.net/blog/utf8-dfa",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 33,
+      "published_at": "2026-12-06T12:55:15+00:00"
+    },
+    {
+      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "canonical_url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 16,
+      "published_at": "2026-12-06T10:56:33.849000-06:00"
+    },
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "canonical_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "source": "lobsters",
+      "sources": [
+        "lobsters"
+      ],
+      "engagement": 23,
+      "published_at": "2026-12-06T05:46:49.032000-06:00"
+    },
+    {
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "canonical_url": "https://nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 48,
+      "published_at": "2026-12-06T02:29:31+00:00"
+    },
+    {
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "canonical_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "source": "rss:Vercel",
+      "sources": [
+        "rss:Vercel"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T21:22:00+00:00"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "rss:OpenAI",
+      "sources": [
+        "rss:OpenAI"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T22:55:00+00:00"
+    },
+    {
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4",
+      "source": "rss:AWS What's New",
+      "sources": [
+        "rss:AWS What's New"
+      ],
+      "engagement": 0,
+      "published_at": "2026-12-04T21:43:00+00:00"
+    },
+    {
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "canonical_url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "engagement": 44,
+      "published_at": "2026-12-05T11:25:59+00:00"
+    }
+  ],
+  "raw_responses": [
+    "[{\"id\":0,\"score\":3,\"category\":\"devops\",\"why\":\"GitHub platform opinion, not your stack\",\"action\":\"skip\"},{\"id\":1,\"score\":4,\"category\":\"security\",\"why\":\"Google.com RCE, not your dependencies\",\"action\":\"skip\"},{\"id\":2,\"score\":3,\"category\":\"security\",\"why\":\"Marketing tool leak in Japan, irrelevant\",\"action\":\"skip\"},{\"id\":3,\"score\":2,\"category\":\"security\",\"why\":\"Generic incident follow-up, low signal\",\"action\":\"skip\"},{\"id\":4,\"score\":7,\"category\":\"backend\",\"why\":\"SQLite maintenance shift affects ecosystem\",\"action\":\"aware\"}]",
+    "[{\"id\":5,\"score\":3,\"category\":\"frontend\",\"why\":\"Novelty FF7-themed component lib; not a standard primitive\",\"action\":\"skip\"},{\"id\":6,\"score\":3,\"category\":\"security\",\"why\":\"Breach notification discussion; no code change required\",\"action\":\"skip\"},{\"id\":7,\"score\":4,\"category\":\"security\",\"why\":\"TeamViewer vuln; not in your React/Node/Supabase dep chain\",\"action\":\"skip\"},{\"id\":8,\"score\":2,\"category\":\"devops\",\"why\":\"LoRa hardware/IoT project; off-topic for your stack\",\"action\":\"skip\"},{\"id\":9,\"score\":3,\"category\":\"ai\",\"why\":\"Vibecoding trend piece; no actionable tool or primitive\",\"action\":\"skip\"}]",
+    "[{\"id\":10,\"score\":2,\"category\":\"frontend\",\"why\":\"fun ASCII demo, no practical use\",\"action\":\"skip\"},{\"id\":11,\"score\":4,\"category\":\"devops\",\"why\":\"macOS firewall update, minor\",\"action\":\"skip\"},{\"id\":12,\"score\":3,\"category\":\"backend\",\"why\":\"opinion piece on software pricing\",\"action\":\"skip\"},{\"id\":13,\"score\":1,\"category\":\"backend\",\"why\":\"business news, irrelevant to stack\",\"action\":\"skip\"},{\"id\":14,\"score\":1,\"category\":\"backend\",\"why\":\"psychology article, not technical\",\"action\":\"skip\"}]",
+    "[{\"id\":15,\"score\":3,\"category\":\"frontend\",\"why\":\"WASM Android demo; no impact on your stack\",\"action\":\"skip\"},{\"id\":16,\"score\":4,\"category\":\"security\",\"why\":\"Proxy infrastructure deep dive; awareness only\",\"action\":\"skip\"},{\"id\":17,\"score\":1,\"category\":\"backend\",\"why\":\"Personal math blog; zero technical relevance\",\"action\":\"skip\"},{\"id\":18,\"score\":7,\"category\":\"backend\",\"why\":\"Durable rate limits = new backend primitive\",\"action\":\"learn\"},{\"id\":19,\"score\":8,\"category\":\"security\",\"why\":\"P-256 deprecation affects your TLS/JWT stack\",\"action\":\"aware\"}]",
+    "[{\"id\":20,\"score\":2,\"category\":\"ai\",\"why\":\"Education policy, not stack-relevant\",\"action\":\"skip\"},{\"id\":21,\"score\":6,\"category\":\"devops\",\"why\":\"Software analysis tool, incremental utility\",\"action\":\"skip\"},{\"id\":22,\"score\":3,\"category\":\"security\",\"why\":\"Regulatory probe, no code impact\",\"action\":\"skip\"},{\"id\":23,\"score\":1,\"category\":\"backend\",\"why\":\"Corporate news, off-topic for devs\",\"action\":\"skip\"},{\"id\":24,\"score\":4,\"category\":\"testing\",\"why\":\"Formal math proof, niche not applicable\",\"action\":\"skip\"}]",
+    "[{\"id\":25,\"score\":2,\"category\":\"ai\",\"why\":\"Cultural opinion piece, no technical impact\",\"action\":\"skip\"},{\"id\":26,\"score\":2,\"category\":\"ai\",\"why\":\"Political drama around Nvidia, no code impact\",\"action\":\"skip\"},{\"id\":27,\"score\":5,\"category\":\"ai\",\"why\":\"May affect Anthropic API token costs\",\"action\":\"skip\"},{\"id\":28,\"score\":1,\"category\":\"ai\",\"why\":\"Business/legal news, irrelevant to stack\",\"action\":\"skip\"},{\"id\":29,\"score\":4,\"category\":\"ai\",\"why\":\"Algorithm deep-dive, not applicable daily\",\"action\":\"skip\"}]",
+    "[{\"id\":30,\"score\":1,\"category\":\"backend\",\"why\":\"Pure math result, no impact on stack\",\"action\":\"skip\"},{\"id\":31,\"score\":2,\"category\":\"devops\",\"why\":\"CAD tool release, unrelated to web stack\",\"action\":\"skip\"},{\"id\":32,\"score\":2,\"category\":\"frontend\",\"why\":\"Opinion thread, no technical signal\",\"action\":\"skip\"},{\"id\":33,\"score\":4,\"category\":\"devops\",\"why\":\"AWS observability feature, not your stack\",\"action\":\"skip\"},{\"id\":34,\"score\":3,\"category\":\"security\",\"why\":\"Policy discussion, no code change required\",\"action\":\"skip\"}]",
+    "[{\"id\":35,\"score\":2,\"category\":\"ai\",\"why\":\"Personal bounty hunt, no stack relevance\",\"action\":\"skip\"},{\"id\":36,\"score\":2,\"category\":\"frontend\",\"why\":\"Cool 3D demo, not applicable to your work\",\"action\":\"skip\"},{\"id\":37,\"score\":4,\"category\":\"ai\",\"why\":\"Copilot pricing/marketing claim, no new primitive\",\"action\":\"skip\"},{\"id\":38,\"score\":5,\"category\":\"ai\",\"why\":\"Open-weight STT model; niche, not your daily stack\",\"action\":\"skip\"},{\"id\":39,\"score\":3,\"category\":\"ai\",\"why\":\"AWS console refresh, no API change for you\",\"action\":\"skip\"}]",
+    "[{\"id\":40,\"score\":4,\"category\":\"ai\",\"why\":\"Model behavior observation, not a new primitive\",\"action\":\"skip\"},{\"id\":41,\"score\":6,\"category\":\"ai\",\"why\":\"Bedrock web search for OpenAI models; not your stack\",\"action\":\"skip\"},{\"id\":42,\"score\":3,\"category\":\"ai\",\"why\":\"Hardware benchmark comparison, no code impact\",\"action\":\"skip\"},{\"id\":43,\"score\":2,\"category\":\"backend\",\"why\":\"Business metric opinion piece, not technical\",\"action\":\"skip\"},{\"id\":44,\"score\":5,\"category\":\"devops\",\"why\":\"Valkey durability in EU Sovereign Cloud only\",\"action\":\"skip\"}]",
+    "[{\"id\":45,\"score\":7,\"category\":\"devops\",\"why\":\"new GitHub Actions primitives for your CI/CD\",\"action\":\"learn\"},{\"id\":46,\"score\":1,\"category\":\"backend\",\"why\":\"political news, irrelevant to your stack\",\"action\":\"skip\"},{\"id\":47,\"score\":3,\"category\":\"ai\",\"why\":\"AI safety opinion, no code impact\",\"action\":\"skip\"},{\"id\":48,\"score\":5,\"category\":\"ai\",\"why\":\"local medical AI tutorial, model release only\",\"action\":\"skip\"},{\"id\":49,\"score\":2,\"category\":\"backend\",\"why\":\"startup lawsuit, no technical relevance\",\"action\":\"skip\"}]",
+    "[{\"id\":50,\"score\":2,\"category\":\"devops\",\"why\":\"Hardware firmware irrelevant to your stack\",\"action\":\"skip\"},{\"id\":51,\"score\":3,\"category\":\"security\",\"why\":\"Theoretical crypto, no practical impact\",\"action\":\"skip\"},{\"id\":52,\"score\":2,\"category\":\"security\",\"why\":\"Historical crypto walkthrough, not applicable\",\"action\":\"skip\"},{\"id\":53,\"score\":2,\"category\":\"devops\",\"why\":\"Space infra opinion, not your runtime\",\"action\":\"skip\"},{\"id\":54,\"score\":2,\"category\":\"frontend\",\"why\":\"Font/AI readability opinion piece\",\"action\":\"skip\"}]",
+    "[{\"id\":55,\"score\":2,\"category\":\"backend\",\"why\":\"AWS Connect update, not in your stack\",\"action\":\"skip\"},{\"id\":56,\"score\":2,\"category\":\"backend\",\"why\":\"Another AWS Connect feature, irrelevant\",\"action\":\"skip\"},{\"id\":57,\"score\":7,\"category\":\"devops\",\"why\":\"New Vercel sandbox streaming primitive for debugging\",\"action\":\"learn\"},{\"id\":58,\"score\":3,\"category\":\"backend\",\"why\":\"Legal dispute over Google reviews, no code impact\",\"action\":\"skip\"},{\"id\":59,\"score\":8,\"category\":\"security\",\"why\":\"P-256 curve potentially compromised, affects TLS/JWT\",\"action\":\"aware\"}]",
+    "[{\"id\":60,\"score\":5,\"category\":\"security\",\"why\":\"Honeypot insights; incremental security learning\",\"action\":\"skip\"},{\"id\":61,\"score\":2,\"category\":\"ai\",\"why\":\"AI study tool aggregator; not relevant to stack\",\"action\":\"skip\"},{\"id\":62,\"score\":1,\"category\":\"devops\",\"why\":\"Retro hardware usage; off-topic for daily work\",\"action\":\"skip\"},{\"id\":63,\"score\":3,\"category\":\"backend\",\"why\":\"Opinion piece on economics; no technical shift\",\"action\":\"skip\"},{\"id\":64,\"score\":2,\"category\":\"devops\",\"why\":\"Personal book-writing toolchain; not broadly applicable\",\"action\":\"skip\"}]",
+    "[{\"id\":65,\"score\":1,\"category\":\"backend\",\"why\":\"personal blog, irrelevant\",\"action\":\"skip\"},{\"id\":66,\"score\":4,\"category\":\"devops\",\"why\":\"generic doc advice\",\"action\":\"skip\"},{\"id\":67,\"score\":2,\"category\":\"backend\",\"why\":\"community chatter\",\"action\":\"skip\"},{\"id\":68,\"score\":6,\"category\":\"ai\",\"why\":\"new Gemini API primitive\",\"action\":\"skip\"},{\"id\":69,\"score\":3,\"category\":\"backend\",\"why\":\"formal verification research\",\"action\":\"skip\"}]",
+    "[{\"id\":70,\"score\":2,\"category\":\"backend\",\"why\":\"AoC puzzle flex, not production relevant\",\"action\":\"skip\"},{\"id\":71,\"score\":3,\"category\":\"frontend\",\"why\":\"Obscure HTML element, no adoption signal\",\"action\":\"skip\"},{\"id\":72,\"score\":6,\"category\":\"backend\",\"why\":\"Good discussion on error-handling patterns\",\"action\":\"skip\"},{\"id\":73,\"score\":3,\"category\":\"backend\",\"why\":\"TLA+ niche, not your daily stack\",\"action\":\"skip\"},{\"id\":74,\"score\":4,\"category\":\"backend\",\"why\":\"UTF-8 automaton improvement, incremental\",\"action\":\"skip\"}]",
+    "[{\"id\":75,\"score\":3,\"category\":\"security\",\"why\":\"CPU bug; cloud vendors handle mitigation\",\"action\":\"skip\"},{\"id\":76,\"score\":2,\"category\":\"ai\",\"why\":\"Hardware ML perf gap; not your stack\",\"action\":\"skip\"},{\"id\":77,\"score\":1,\"category\":\"backend\",\"why\":\"Education funding program; irrelevant to coding\",\"action\":\"skip\"},{\"id\":78,\"score\":4,\"category\":\"frontend\",\"why\":\"Amazon design system update; minor token change\",\"action\":\"skip\"},{\"id\":79,\"score\":3,\"category\":\"security\",\"why\":\"AI vendor crypto statement; no code impact\",\"action\":\"skip\"}]",
+    "[{\"id\":80,\"score\":3,\"category\":\"devops\",\"why\":\"AWS networking GA, not your stack\",\"action\":\"skip\"},{\"id\":81,\"score\":4,\"category\":\"ai\",\"why\":\"Another Bedrock model, incremental\",\"action\":\"skip\"},{\"id\":82,\"score\":6,\"category\":\"backend\",\"why\":\"SIMD ASCII validation perf gains\",\"action\":\"skip\"}]"
+  ]
+}
